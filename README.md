@@ -4,15 +4,15 @@
 
 我更关注“能直接上手”的学习体验：从零基础入门、项目实战、开发环境配置、部署上线，到常见报错和国内使用方案，尽量把复杂工具讲成普通开发者也能跟着做的教程。
 
-- AI Coding：Codex 安装配置、国内接入、代理配置、DeepSeek 接入、Skills 工作流、MCP 实战开发等。
+- AI Coding：Codex 安装配置、Gemini 安装配置、国内接入、代理配置、DeepSeek 接入、Skills 工作流、MCP 实战开发等。
 - 后端开发：Go、Gin、GORM、go-zero、gRPC、日志框架、博客系统、接口文档、项目部署等。
 - 前端与全栈：Vue3、Nuxt、Axios、TypeScript、浏览器插件、前后端分离项目等。
 - 基础设施：Docker、Linux、Nginx、MySQL、Redis、PostgreSQL、MongoDB、MinIO、Kafka、RabbitMQ 等。
 
 | 播放量 | 代表视频 | 方向 |
 | ---: | --- | --- |
+| 62.9 万 | [新版Codex零基础入门：GPT‑5.6接入与国内配置完整教程](https://www.bilibili.com/video/BV1YsNg6eEko) | AI Coding / Codex |
 | 34.0 万 | [Codex 新手保姆级教程：从安装配置到项目实战，一套视频讲明白](https://www.bilibili.com/video/BV1SjGi6nEZ6/?spm_id_from=333.1387.upload.video_card.click) | AI Coding / Codex |
-| 12.0 万 | [cc switch 王炸更新：codex++可以不需要了](https://www.bilibili.com/video/BV1ghJG6uEH8/?spm_id_from=333.1387.upload.video_card.click) | AI Coding 工具 |
 | 9.7 万 | Gin 框架入门课程 2022 年 12 月更新 | Go / Gin |
 | 8.7 万 | 博客项目：从 0 到 1 开发出属于你的个人博客 | 全栈项目 |
 | 7.8 万 | Codex 接入 DeepSeek 手把手教程 | AI Coding / DeepSeek |
@@ -32,6 +32,8 @@
 
 | 项目 | Star | Fork | 介绍 |
 | --- | ---: | ---: | --- |
+| [codex-image2-skill](https://github.com/fengfengzhidao/codex-image2-skill) | 168 | 15 | 用于 Codex 的生图 Skill，支持通过自定义 API 进行文生图、单图/多图及局部编辑与批量生图，内置中文本地配置页和 Windows/macOS 原生可执行文件。 |
+| [DeskBox](https://github.com/fengfengzhidao/DeskBox) | 0 | 0 | 基于 Rust + Tauri 2 + React 构建的轻量级桌面分区收纳软件，支持自由分区、多 Tab 标签页、文件夹内直接下钻浏览与图标缩放。 |
 | [fengfeng_blog](https://github.com/fengfengzhidao/fengfeng_blog) | 104 | 23 | 枫枫知道个人博客项目，包含博客站点的后端、页面模板、静态资源和数据库脚本，适合用来学习完整博客系统的搭建。 |
 | [sunsetbot](https://github.com/fengfengzhidao/sunsetbot) | 24 | 6 | 火烧云推送服务，会定时获取城市朝霞、晚霞指数，达到配置阈值后通过消息推送提醒，支持配置文件和 Docker 部署。 |
 | [fast_gin](https://github.com/fengfengzhidao/fast_gin) | 20 | 10 | 基于 Gin 的 Go Web 项目，沉淀常用后端开发结构和接口开发实践，适合学习 Go Web 服务开发。 |
